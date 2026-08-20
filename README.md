@@ -1,59 +1,33 @@
 <div align="center">
 
-🌲 PixForest
+# 🌲 PixForest
 
 Modern frontend concept for a Telegram tap-to-earn game.
 
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-
-
-
-⚡ Frontend Only • Mobile-First Design • Tap-to-Earn UI
+**⚡ Frontend Only **
 
 </div>
 
-📖 About
+---
+
+## 📖 About
 
 PixForest is a mobile-first frontend concept for a Telegram tap-to-earn game.
 
-Players can tap to collect points, manage their energy, view referral information, explore earning tasks, and browse upgrade options through a clean game-style interface.
+Players can tap to collect points, manage their energy, view referral information, explore earning tasks, and browse upgrade options through a clean game-style interface. 
 
-Note: This repository contains the frontend only. Game data is stored locally in the browser and no Telegram bot backend is included.
+> **Note:** This repository contains the frontend only. Game data is stored locally in the browser and no Telegram bot backend is included.
 
-✨ Features
+ 
+ 
 
-🌲 Interactive Tap-to-Earn Screen
+## 📂 Project Structure
 
-⚡ Energy System with Automatic Recovery
-
-💾 Progress Saved in Local Storage
-
-👥 Friends and Referral Page
-
-🪙 Earning Tasks Interface
-
-🚀 Upgrade and Boost Interface
-
-📱 Mobile-First Layout
-
-🎨 Animated Game UI
-
-🛠️ Technologies
-
-HTML5
-
-CSS3
-
-JavaScript (Vanilla)
-
-Animate.css
-
-WOW.js
-
-Local Storage API
-
-📂 Project Structure
-
+```text
 ├── css/
 │   └── style.css
 ├── img/
@@ -70,31 +44,19 @@ Local Storage API
 ├── earn.html
 ├── boost.html
 └── README.md
+```
 
-🚀 Getting Started
+---
+
+##  Getting Started
 
 Clone the repository:
 
-git clone https://github.com/itsheaven-dev/PixForest.git
+```bash
+git clone https://github.com/itsheaven-dev/PixForest/
+```
 
-Open:
-
-index.html
-
-or run the project using any local web server.
-
-📸 Preview
-
-Add a project screenshot here.
-
-preview.png
-
-📄 License
-
-This project is intended for educational and portfolio purposes.
+ 
 
 <div align="center">
 
-Made with ❤️
-
-</div>
